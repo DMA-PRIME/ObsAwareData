@@ -484,13 +484,13 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,Arizona,state,04,
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent_smoothed,0.12,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent,0.21,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent_smoothed,0.12,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,Decreasing,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,Decreasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-01,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,Arizona,state,04,state_fips_placeholder,4000,combined,ed_visit_percent,7.23,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,Arizona,state,04,state_fips_placeholder,4000,combined,ed_visit_percent_smoothed,5.13,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent,3.93,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent_smoothed,2.98,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-11-12,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent_smoothed,2.98,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent,2.12,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent_smoothed,1.25,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent,1.31,percent_ed_visits,observed_valid,confirmed
@@ -517,9 +517,9 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,Arizona,state,04,
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent_smoothed,0.16,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent,0.26,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent_smoothed,0.19,percent_ed_visits,flagged_anomalous,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-08,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,Arizona,state,04,state_fips_placeholder,4000,combined,ed_visit_percent,9.71,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,Arizona,state,04,state_fips_placeholder,4000,combined,ed_visit_percent_smoothed,11.69,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent,4.13,percent_ed_visits,observed_valid,confirmed
@@ -547,9 +547,9 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent,1.98,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent_smoothed,1.72,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent,0.27,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent_smoothed,0.21,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent_smoothed,0.21,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent,0.39,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent_smoothed,0.32,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent_smoothed,0.32,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
@@ -591,21 +591,21 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent,2.0,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent_smoothed,1.85,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent,0.46,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent_smoothed,0.3,percent_ed_visits,flagged_anomalous,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent_smoothed,0.3,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent,0.62,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent_smoothed,0.44,percent_ed_visits,flagged_anomalous,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent_smoothed,0.44,percent_ed_visits,flagged_anomalous,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,combined,ed_visit_percent,4.84,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,combined,ed_visit_percent_smoothed,3.51,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent,2.91,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent_smoothed,2.3,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,covid,ed_visit_percent_smoothed,2.3,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent,1.06,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_visit_percent_smoothed,0.6,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent,0.96,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_visit_percent_smoothed,0.66,percent_ed_visits,flagged_anomalous,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,Arizona,state,04,state_fips_placeholder,4000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-26,Arizona,state,04,state_fips_placeholder,4000,combined,ed_visit_percent,12.67,percent_ed_visits,observed_valid,confirmed
