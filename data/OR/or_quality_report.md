@@ -7,7 +7,7 @@ Generated from the published files in this folder. Overall result: **all checks 
 - State FIPS code: 41
 - Emergency-department regions (CDC health service areas): 14
 - Wastewater sampling sites: 38 (with COVID-19 data: 38; influenza A: 38; RSV: 37)
-- Source releases cited by the latest values (each row cites the release that first published its current value): hospital admissions 2025-04-04 to 2026-11-20 (91 releases); ED visits 2025-08-15 to 2026-11-18 (54 releases); wastewater 2026-08-07 to 2026-11-20 (15 releases)
+- Source releases cited by the latest values (each row cites the release that first published its current value): hospital admissions 2025-04-04 to 2026-12-04 (92 releases); ED visits 2025-08-15 to 2026-12-02 (56 releases); wastewater 2026-08-07 to 2026-11-30 (16 releases)
 
 ## Files
 
@@ -19,11 +19,11 @@ Generated from the published files in this folder. Overall result: **all checks 
 | `or_long_latest_2023.csv` | 19,469 | 15 | 4.4 |
 | `or_long_latest_2024.csv` | 22,541 | 15 | 5.1 |
 | `or_long_latest_2025.csv` | 23,861 | 15 | 5.4 |
-| `or_long_latest_2026.csv` | 19,862 | 15 | 4.5 |
-| `or_nhsn_wide.csv` | 328 | 24 | 0.1 |
-| `or_nssp_wide.csv` | 3,240 | 30 | 1.2 |
-| `or_nwss_wide.csv` | 7,624 | 24 | 2.0 |
-| `or_all_sources_wide.csv` | 328 | 1,079 | 2.7 |
+| `or_long_latest_2026.csv` | 20,508 | 15 | 4.6 |
+| `or_nhsn_wide.csv` | 330 | 24 | 0.1 |
+| `or_nssp_wide.csv` | 3,270 | 30 | 1.2 |
+| `or_nwss_wide.csv` | 7,654 | 24 | 2.0 |
+| `or_all_sources_wide.csv` | 330 | 1,079 | 2.7 |
 | `or_census_context.csv` | 24 | 6 | 0.0 |
 
 ## Coverage
@@ -32,16 +32,16 @@ A week counts as "with data" when the primary measure (weekly admissions, ED vis
 
 | Source | Pathogen | Regions or sites with data | First week with data | Last week with data |
 |---|---|---|---|---|
-| Hospital admissions (NHSN) | covid | 1 | 2020-08-08 | 2026-11-14 |
-| Hospital admissions (NHSN) | influenza | 1 | 2020-10-17 | 2026-11-14 |
-| Hospital admissions (NHSN) | rsv | 1 | 2024-10-12 | 2026-11-14 |
-| Emergency department visits (NSSP) | covid | 15 | 2022-10-01 | 2026-11-14 |
-| Emergency department visits (NSSP) | influenza | 15 | 2022-10-01 | 2026-11-14 |
-| Emergency department visits (NSSP) | rsv | 15 | 2022-10-01 | 2026-11-14 |
+| Hospital admissions (NHSN) | covid | 1 | 2020-08-08 | 2026-11-28 |
+| Hospital admissions (NHSN) | influenza | 1 | 2020-10-17 | 2026-11-28 |
+| Hospital admissions (NHSN) | rsv | 1 | 2024-10-12 | 2026-11-28 |
+| Emergency department visits (NSSP) | covid | 15 | 2022-10-01 | 2026-11-28 |
+| Emergency department visits (NSSP) | influenza | 15 | 2022-10-01 | 2026-11-28 |
+| Emergency department visits (NSSP) | rsv | 15 | 2022-10-01 | 2026-11-28 |
 | Emergency department visits (NSSP) | combined | 15 | 2022-10-01 | 2024-09-28 |
-| Wastewater (NWSS) | covid | 38 | 2022-01-01 | 2026-11-14 |
-| Wastewater (NWSS) | influenza | 38 | 2022-01-01 | 2026-11-14 |
-| Wastewater (NWSS) | rsv | 37 | 2022-09-03 | 2026-11-07 |
+| Wastewater (NWSS) | covid | 38 | 2022-01-01 | 2026-11-21 |
+| Wastewater (NWSS) | influenza | 38 | 2022-01-01 | 2026-11-21 |
+| Wastewater (NWSS) | rsv | 37 | 2022-09-03 | 2026-11-21 |
 
 ## Reliability flags
 
@@ -49,16 +49,16 @@ Number of rows in `or_long_latest_<year>.csv` (all years) by source, measure, an
 
 | Source | Measure | observed_valid | observed_zero | observed_low_coverage | flagged_anomalous | incidental_missing | structural_absent |
 |---|---|---|---|---|---|---|---|
-| NHSN | coverage_status | 702 | 0 | 73 | 0 | 0 | 209 |
-| NHSN | hospital_admission_count | 638 | 68 | 0 | 50 | 19 | 209 |
-| NHSN | hospital_reporting_count | 756 | 19 | 0 | 0 | 0 | 209 |
-| NSSP | ed_trend_category | 9,053 | 0 | 667 | 0 | 0 | 0 |
-| NSSP | ed_visit_percent | 8,358 | 2,937 | 0 | 0 | 1,665 | 0 |
-| NSSP | ed_visit_percent_smoothed | 8,834 | 494 | 0 | 1,103 | 2,529 | 0 |
-| NSSP | participation_status | 2,376 | 0 | 648 | 0 | 0 | 0 |
-| NWSS | participation_status | 16,710 | 0 | 2,435 | 0 | 0 | 0 |
-| NWSS | wastewater_activity_category | 17,764 | 0 | 0 | 1,381 | 0 | 0 |
-| NWSS | wastewater_activity_level | 17,764 | 0 | 0 | 1,381 | 0 | 0 |
+| NHSN | coverage_status | 708 | 0 | 73 | 0 | 0 | 209 |
+| NHSN | hospital_admission_count | 643 | 68 | 0 | 51 | 19 | 209 |
+| NHSN | hospital_reporting_count | 762 | 19 | 0 | 0 | 0 | 209 |
+| NSSP | ed_trend_category | 9,137 | 0 | 673 | 0 | 0 | 0 |
+| NSSP | ed_visit_percent | 8,427 | 2,958 | 0 | 0 | 1,695 | 0 |
+| NSSP | ed_visit_percent_smoothed | 8,918 | 491 | 0 | 1,104 | 2,567 | 0 |
+| NSSP | participation_status | 2,398 | 0 | 654 | 0 | 0 | 0 |
+| NWSS | participation_status | 17,091 | 0 | 2,144 | 0 | 0 | 0 |
+| NWSS | wastewater_activity_category | 17,842 | 0 | 0 | 1,393 | 0 | 0 |
+| NWSS | wastewater_activity_level | 17,842 | 0 | 0 | 1,393 | 0 | 0 |
 
 Thresholds behind `observed_low_coverage` and `flagged_anomalous` for this state (method in `METHODS.md`):
 
@@ -77,13 +77,13 @@ Census margin-of-error variables carrying the Census Bureau's negative placehold
 
 Location: GitHub Release assets, not stored in the repository. `metadata/release_assets.csv` lists this state's files in order, with download links and checksums: one `full` file, then one `increment` per later release holding only the source snapshots first published in it. Concatenating them in that order, keeping only the first header line, gives the complete table described here.
 
-Every published version of every value, one row per (source, week, region, pathogen, measure, source snapshot): 3,186,608 rows covering 99,051 distinct values. Of those, 38,500 (38.9%) took more than one distinct value across snapshots, i.e. were revised after first publication.
+Every published version of every value, one row per (source, week, region, pathogen, measure, source snapshot): 3,391,739 rows covering 99,697 distinct values. Of those, 38,828 (38.9%) took more than one distinct value across snapshots, i.e. were revised after first publication.
 
 | Source | Snapshots | Earliest snapshot | Latest snapshot | Rows |
 |---|---|---|---|---|
-| NHSN | 128 | 2025-04-04 | 2026-11-20 | 338,058 |
-| NSSP | 59 | 2025-08-15 | 2026-11-18 | 1,959,155 |
-| NWSS | 16 | 2026-08-07 | 2026-11-20 | 889,395 |
+| NHSN | 132 | 2025-04-04 | 2026-12-04 | 349,920 |
+| NSSP | 61 | 2025-08-15 | 2026-12-02 | 2,037,020 |
+| NWSS | 18 | 2026-08-07 | 2026-12-04 | 1,004,799 |
 
 ## Consistency checks
 
@@ -91,11 +91,11 @@ Every published version of every value, one row per (source, week, region, patho
 |---|---|---|
 | `or_long_latest_<year>.csv`: each file holds only weeks ending in its year | PASS | 7 files (2020, 2021, 2022, 2023, 2024, 2025, 2026); 0 rows in the wrong file |
 | Long table: one row per (source, week, region type, region, pathogen, measure) | PASS | 0 duplicate keys |
-| `or_nhsn_wide.csv` matches the long table | PASS | 2,952 cells; missing 0, unexpected 0, differing 0 |
-| `or_nssp_wide.csv` matches the long table | PASS | 38,664 cells; missing 0, unexpected 0, differing 0 |
-| `or_nwss_wide.csv` matches the long table | PASS | 57,435 cells; missing 0, unexpected 0, differing 0 |
-| `or_all_sources_wide.csv` matches the long table | PASS | 99,051 cells; missing 0, unexpected 0, differing 0 |
+| `or_nhsn_wide.csv` matches the long table | PASS | 2,970 cells; missing 0, unexpected 0, differing 0 |
+| `or_nssp_wide.csv` matches the long table | PASS | 39,022 cells; missing 0, unexpected 0, differing 0 |
+| `or_nwss_wide.csv` matches the long table | PASS | 57,705 cells; missing 0, unexpected 0, differing 0 |
+| `or_all_sources_wide.csv` matches the long table | PASS | 99,697 cells; missing 0, unexpected 0, differing 0 |
 | `or_all_sources_wide.csv` census columns match `or_census_context.csv` | PASS | 24 columns, constant across all weeks |
-| All-sources table has one row per week, weekly with no gaps, covering every week in the long table | PASS | 328 weeks, 2020-08-08 to 2026-11-14 |
+| All-sources table has one row per week, weekly with no gaps, covering every week in the long table | PASS | 330 weeks, 2020-08-08 to 2026-11-28 |
 | Revision history: one row per (key, source snapshot) | PASS | 0 duplicates |
 | Every latest-table row appears, with the same value, in the revision history | PASS | 0 missing, 0 differing |

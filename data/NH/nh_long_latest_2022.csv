@@ -479,24 +479,24 @@ nhsn,nhsn_20250404_standard_23033eae00c6,2025-04-04,2022-12-03,New Hampshire,sta
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent_smoothed,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261112_standard_e5415c47b084,2026-11-12,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent,2.81,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261112_standard_e5415c47b084,2026-11-12,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,3.15,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261125_standard_b8c3a44d2f3b,2026-11-25,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,3.14,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent,0.16,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,0.26,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,0.64,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.45,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.45,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-22,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent_smoothed,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261028_standard_837874e58705,2026-10-28,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent,2.68,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,2.93,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,2.93,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent,0.38,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,0.3,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,0.3,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,1.11,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.71,percent_ed_visits,flagged_anomalous,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.71,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-29,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-15,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-15,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent_smoothed,,percent_ed_visits,incidental_missing,confirmed
@@ -511,13 +511,13 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-15,New Hampshire,sta
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-15,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent_smoothed,,percent_ed_visits,incidental_missing,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent,2.27,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,2.58,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent,2.26,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,2.58,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent,0.76,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,0.44,percent_ed_visits,flagged_anomalous,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,0.44,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,1.41,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,1.06,percent_ed_visits,flagged_anomalous,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Decreasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Decreasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-05,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent,,percent_ed_visits,incidental_missing,confirmed
@@ -528,7 +528,7 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,New Hampshire,sta
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,0.72,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,1.58,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,1.37,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Decreasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-11-12,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Decreasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-12,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-03,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent,,percent_ed_visits,incidental_missing,confirmed
@@ -558,7 +558,7 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,New Hampshire,sta
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent,2.76,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,2.37,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent,7.71,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,5.33,percent_ed_visits,flagged_anomalous,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-12-17,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,5.32,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,0.49,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.76,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-17,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
@@ -583,9 +583,9 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,New Hampshire,sta
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,0.12,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,0.33,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.23,percent_ed_visits,flagged_anomalous,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-08,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-19,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-19,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent_smoothed,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-11-19,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent,1.56,percent_ed_visits,observed_valid,confirmed
@@ -616,17 +616,17 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,New Hampshire,sta
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,0.08,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,0.24,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.15,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-10-01,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,No Change,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent_smoothed,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent,2.95,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,2.64,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent,7.23,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,6.61,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,6.6,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,0.37,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.53,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261125_standard_b8c3a44d2f3b,2026-11-25,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,0.52,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2022-12-24,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_trend_category,Decreasing,categorical_trend,observed_valid,observed_definition_uncertain
