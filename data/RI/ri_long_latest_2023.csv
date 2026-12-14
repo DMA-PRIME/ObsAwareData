@@ -535,7 +535,7 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-11-18,Rhode Island,stat
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-11-18,Rhode Island,state,44,state_fips_placeholder,44000,rsv,ed_trend_category,Increasing,categorical_trend,observed_valid,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-09,Rhode Island,state,44,state_fips_placeholder,44000,combined,ed_visit_percent,4.24,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-09,Rhode Island,state,44,state_fips_placeholder,44000,combined,ed_visit_percent_smoothed,3.62,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-09,Rhode Island,state,44,state_fips_placeholder,44000,covid,ed_visit_percent,1.87,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261209_standard_fdada3a633ba,2026-12-09,2023-12-09,Rhode Island,state,44,state_fips_placeholder,44000,covid,ed_visit_percent,1.88,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-09,Rhode Island,state,44,state_fips_placeholder,44000,covid,ed_visit_percent_smoothed,1.74,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-09,Rhode Island,state,44,state_fips_placeholder,44000,influenza,ed_visit_percent,1.1,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-09,Rhode Island,state,44,state_fips_placeholder,44000,influenza,ed_visit_percent_smoothed,0.8,percent_ed_visits,flagged_anomalous,confirmed
@@ -1031,7 +1031,7 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-11-25,Rhode Island,stat
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,Rhode Island,state,44,state_fips_placeholder,44000,combined,ed_visit_percent,6.89,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,Rhode Island,state,44,state_fips_placeholder,44000,combined,ed_visit_percent_smoothed,5.53,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,Rhode Island,state,44,state_fips_placeholder,44000,covid,ed_visit_percent,3.21,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,Rhode Island,state,44,state_fips_placeholder,44000,covid,ed_visit_percent_smoothed,2.62,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261209_standard_fdada3a633ba,2026-12-09,2023-12-23,Rhode Island,state,44,state_fips_placeholder,44000,covid,ed_visit_percent_smoothed,2.63,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,Rhode Island,state,44,state_fips_placeholder,44000,influenza,ed_visit_percent,2.7,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,Rhode Island,state,44,state_fips_placeholder,44000,influenza,ed_visit_percent_smoothed,1.87,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,Rhode Island,state,44,state_fips_placeholder,44000,rsv,ed_visit_percent,1.11,percent_ed_visits,observed_valid,confirmed

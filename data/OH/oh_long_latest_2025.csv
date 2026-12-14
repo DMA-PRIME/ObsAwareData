@@ -18543,7 +18543,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-27,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-27,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-27,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-27,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-12-27,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,5.77,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-12-27,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,5.76,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261016_783a613219a8,2026-10-16,2025-12-27,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-12-27,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,62.3,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-27,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -18849,7 +18849,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-20,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-20,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-20,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-20,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-12-20,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,3.88,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-12-20,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,3.87,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-12-20,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-12-20,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,13.34,wval_index_not_cross_pathogen_comparable,flagged_anomalous,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-12-20,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,High,ordinal_category,flagged_anomalous,confirmed
@@ -19171,7 +19171,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-13,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-13,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-13,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-13,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-12-13,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,10.51,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-12-13,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,10.48,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-12-13,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-13,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-13,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
@@ -19493,7 +19493,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-06,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-06,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-06,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-06,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-12-06,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,3.85,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-12-06,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,3.84,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-06,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-06,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-12-06,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
@@ -24595,7 +24595,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-08-16,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-08-16,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-08-16,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-08-16,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-08-16,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,1.71,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-08-16,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,1.7,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-08-16,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-08-16,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-08-16,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
@@ -30137,7 +30137,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-04-26,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-04-26,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-04-26,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-04-26,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-04-26,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,5.91,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-04-26,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,5.89,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261016_783a613219a8,2026-10-16,2025-04-26,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-04-26,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-04-26,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
@@ -31735,8 +31735,8 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-29,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-29,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-29,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-29,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-03-29,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,2.61,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-03-29,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-03-29,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,2.6,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-03-29,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-29,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-29,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261016_783a613219a8,2026-10-16,2025-03-29,ID:1535,sampling_site,ID:1535,state_territory,Ohio,covid,wastewater_activity_level,4.46,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
@@ -32137,7 +32137,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-22,ID:1534,sampling_site,ID:1
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,flagged_anomalous,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,flagged_anomalous,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-03-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,5.28,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-03-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,5.27,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261016_783a613219a8,2026-10-16,2025-03-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-22,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-22,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
@@ -32935,7 +32935,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-08,ID:1534,sampling_site,ID:1
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-03-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,17.99,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-03-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,17.93,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-08,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,8.54,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-08,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
@@ -33333,7 +33333,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-01,ID:1534,sampling_site,ID:1
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-03-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,8.86,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-03-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,8.83,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261016_783a613219a8,2026-10-16,2025-03-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-03-01,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,26.27,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-03-01,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -33729,7 +33729,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-22,ID:1528,sampling_site,ID:1
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-22,ID:1528,sampling_site,ID:1528,state_territory,Ohio,covid,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-02-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,4.81,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-02-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,4.8,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-22,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-22,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,45.47,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-22,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -34095,7 +34095,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-15,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-15,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-15,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-15,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-02-15,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,7.7,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-02-15,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,7.68,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-15,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-15,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,40.78,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-15,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -34483,7 +34483,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-08,ID:1534,sampling_site,ID:1
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-02-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,2.74,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-02-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,2.73,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261016_783a613219a8,2026-10-16,2025-02-08,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261016_783a613219a8,2026-10-16,2025-02-08,ID:1535,sampling_site,ID:1535,state_territory,Ohio,covid,wastewater_activity_level,9.47,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261016_783a613219a8,2026-10-16,2025-02-08,ID:1535,sampling_site,ID:1535,state_territory,Ohio,covid,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
@@ -34873,7 +34873,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-01,ID:1534,sampling_site,ID:1
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-02-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,5.86,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-02-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,5.85,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-01,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-02-01,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,49.96,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-02-01,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -36029,7 +36029,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-01-11,ID:1528,sampling_site,ID:1
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-01-11,ID:1528,sampling_site,ID:1528,state_territory,Ohio,covid,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-01-11,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,191.11,wval_index_not_cross_pathogen_comparable,flagged_anomalous,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-11,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very High,ordinal_category,flagged_anomalous,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-01-11,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,6.76,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-01-11,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,6.74,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2025-01-11,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-11,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-11,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
@@ -36423,7 +36423,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-04,ID:1534,sampling_site,ID:1
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-04,ID:1534,sampling_site,ID:1534,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-04,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-04,ID:1534,sampling_site,ID:1534,state_territory,Ohio,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261016_783a613219a8,2026-10-16,2025-01-04,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,20.27,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2025-01-04,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_level,20.2,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-04,ID:1534,sampling_site,ID:1534,state_territory,Ohio,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-04,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2025-01-04,ID:1535,sampling_site,ID:1535,state_territory,Ohio,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
