@@ -469,7 +469,7 @@ nhsn,nhsn_20250404_standard_23033eae00c6,2025-04-04,2023-06-24,Alabama,state,01,
 nhsn,nhsn_20250404_standard_23033eae00c6,2025-04-04,2023-06-24,Alabama,state,01,state_abbreviation,AL,rsv,coverage_status,,categorical_coverage_status,structural_absent,observed_definition_uncertain
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-02-04,Alabama,state,01,state_fips_placeholder,1000,combined,ed_visit_percent,3.31,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-02-04,Alabama,state,01,state_fips_placeholder,1000,combined,ed_visit_percent_smoothed,3.52,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-02-04,Alabama,state,01,state_fips_placeholder,1000,covid,ed_visit_percent,2.82,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261209_standard_fdada3a633ba,2026-12-09,2023-02-04,Alabama,state,01,state_fips_placeholder,1000,covid,ed_visit_percent,2.83,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-02-04,Alabama,state,01,state_fips_placeholder,1000,covid,ed_visit_percent_smoothed,2.92,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-02-04,Alabama,state,01,state_fips_placeholder,1000,influenza,ed_visit_percent,0.43,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-02-04,Alabama,state,01,state_fips_placeholder,1000,influenza,ed_visit_percent_smoothed,0.55,percent_ed_visits,observed_valid,confirmed
@@ -14679,7 +14679,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-03-18,ID:5,sampling_site,ID:5,st
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-03-18,ID:5,sampling_site,ID:5,state_territory,Alabama,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-03-18,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_level,13.74,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-03-18,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
-nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-03-18,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,1.82,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2023-03-18,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,1.83,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-03-18,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-03-18,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_level,1.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-03-18,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
@@ -14981,7 +14981,7 @@ nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-01-07,ID:12,sampling_site,ID:12,
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-01-07,ID:12,sampling_site,ID:12,state_territory,Alabama,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-01-07,ID:2,sampling_site,ID:2,state_territory,Alabama,covid,wastewater_activity_level,5.79,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-01-07,ID:2,sampling_site,ID:2,state_territory,Alabama,covid,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
-nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-01-07,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,4.65,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2023-01-07,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,4.66,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-01-07,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-01-07,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_level,3.08,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-01-07,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
@@ -15017,7 +15017,7 @@ nwss,nwss_20261204_5b224ed04844,2026-12-04,2023-12-30,ID:5,sampling_site,ID:5,st
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-30,ID:5,sampling_site,ID:5,state_territory,Alabama,rsv,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-30,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_level,47.6,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-30,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
-nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-30,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,7.31,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2023-12-30,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,7.33,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-30,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261023_efe83789f765,2026-10-23,2023-12-30,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_level,10.45,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-30,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -15059,7 +15059,7 @@ nwss,nwss_20261204_5b224ed04844,2026-12-04,2023-12-23,ID:5,sampling_site,ID:5,st
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-23,ID:5,sampling_site,ID:5,state_territory,Alabama,rsv,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-23,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_level,49.34,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-23,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261130_e29319230745,2026-11-30,2023-12-23,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,14.17,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2023-12-23,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,14.2,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-23,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261023_efe83789f765,2026-10-23,2023-12-23,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_level,13.9,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-23,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -15095,7 +15095,7 @@ nwss,nwss_20261204_5b224ed04844,2026-12-04,2023-12-16,ID:5,sampling_site,ID:5,st
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-16,ID:5,sampling_site,ID:5,state_territory,Alabama,rsv,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-16,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_level,35.65,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-16,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261130_e29319230745,2026-11-30,2023-12-16,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,5.2,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2023-12-16,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,5.21,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-16,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_category,Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261023_efe83789f765,2026-10-23,2023-12-16,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_level,9.23,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-16,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -15131,7 +15131,7 @@ nwss,nwss_20261204_5b224ed04844,2026-12-04,2023-12-09,ID:5,sampling_site,ID:5,st
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-09,ID:5,sampling_site,ID:5,state_territory,Alabama,rsv,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-09,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_level,11.64,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-09,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
-nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-09,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,6.79,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2023-12-09,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,6.8,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-09,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261023_efe83789f765,2026-10-23,2023-12-09,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_level,11.71,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-09,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
@@ -15161,7 +15161,7 @@ nwss,nwss_20261204_5b224ed04844,2026-12-04,2023-12-02,ID:5,sampling_site,ID:5,st
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-02,ID:5,sampling_site,ID:5,state_territory,Alabama,rsv,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-02,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_level,23.91,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-02,ID:5,sampling_site,ID:5,state_territory,Alabama,covid,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
-nwss,nwss_20261130_e29319230745,2026-11-30,2023-12-02,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,9.02,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261211_1e4c68456270,2026-12-11,2023-12-02,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_level,9.04,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-02,ID:6,sampling_site,ID:6,state_territory,Alabama,influenza,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261023_efe83789f765,2026-10-23,2023-12-02,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_level,11.89,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-02,ID:6,sampling_site,ID:6,state_territory,Alabama,rsv,wastewater_activity_category,Very High,ordinal_category,observed_valid,confirmed
