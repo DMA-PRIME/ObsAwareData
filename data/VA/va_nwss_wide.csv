@@ -186,6 +186,7 @@ ID:1978,sampling_site,ID:1978,state_territory,Virginia,2026-11-14,full_participa
 ID:1978,sampling_site,ID:1978,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,observed_valid,Very Low,observed_valid,13.39,observed_valid,35.82,observed_valid,1.0,observed_valid
 ID:1978,sampling_site,ID:1978,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very Low,flagged_anomalous,Very Low,observed_valid,27.7,observed_valid,1.0,flagged_anomalous,1.0,observed_valid
 ID:1978,sampling_site,ID:1978,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Moderate,observed_valid,Very Low,observed_valid,Very Low,observed_valid,6.96,observed_valid,1.0,observed_valid,1.0,observed_valid
+ID:1978,sampling_site,ID:1978,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Moderate,observed_valid,Very Low,observed_valid,Very Low,observed_valid,6.29,observed_valid,1.0,observed_valid,1.0,observed_valid
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2023-02-25,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2023-03-04,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2023-03-11,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.91,observed_valid,,,,
@@ -377,13 +378,14 @@ ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-09-26,full_participa
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-10-03,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-10-10,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,22.08,flagged_anomalous,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-10-17,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,29.12,observed_valid,,,,
-ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-10-24,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,123.11,observed_valid,,,,
+ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-10-24,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,197.52,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-10-31,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,6.01,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-11-07,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,29.29,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-11-14,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,70.57,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,158.62,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,194.88,observed_valid,,,,
 ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,95.54,observed_valid,,,,
+ID:1979,sampling_site,ID:1979,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,197.52,observed_valid,,,,
 ID:1982,sampling_site,ID:1982,state_territory,Virginia,2022-05-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,15.73,observed_valid,,,,
 ID:1982,sampling_site,ID:1982,state_territory,Virginia,2022-05-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,12.85,observed_valid,,,,
 ID:1982,sampling_site,ID:1982,state_territory,Virginia,2022-06-04,full_participation,observed_valid,,,,,High,observed_valid,,,,,10.63,observed_valid,,,,
@@ -618,7 +620,8 @@ ID:1982,sampling_site,ID:1982,state_territory,Virginia,2026-11-07,full_participa
 ID:1982,sampling_site,ID:1982,state_territory,Virginia,2026-11-14,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Moderate,observed_valid,Very Low,observed_valid,Very Low,observed_valid,7.17,observed_valid,1.0,observed_valid,1.0,observed_valid
 ID:1982,sampling_site,ID:1982,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,flagged_anomalous,Very Low,observed_valid,12.94,observed_valid,20.5,flagged_anomalous,1.0,observed_valid
 ID:1982,sampling_site,ID:1982,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,observed_valid,Very Low,observed_valid,15.84,observed_valid,614.29,observed_valid,1.0,observed_valid
-ID:1982,sampling_site,ID:1982,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,observed_valid,Very High,flagged_anomalous,18.81,observed_valid,307.64,observed_valid,92.2,flagged_anomalous
+ID:1982,sampling_site,ID:1982,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,observed_valid,Very High,flagged_anomalous,20.84,observed_valid,307.64,observed_valid,92.2,flagged_anomalous
+ID:1982,sampling_site,ID:1982,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,observed_valid,Very High,observed_valid,24.06,observed_valid,58.01,observed_valid,20.61,observed_valid
 ID:1983,sampling_site,ID:1983,state_territory,Virginia,2022-12-17,full_participation,observed_valid,reduced_participation,observed_low_coverage,reduced_participation,observed_low_coverage,Very High,observed_valid,Very High,observed_valid,Very High,observed_valid,12.41,observed_valid,68.76,observed_valid,15.16,observed_valid
 ID:1983,sampling_site,ID:1983,state_territory,Virginia,2022-12-24,full_participation,observed_valid,reduced_participation,observed_low_coverage,reduced_participation,observed_low_coverage,High,observed_valid,High,observed_valid,Very Low,flagged_anomalous,8.8,observed_valid,13.64,observed_valid,1.0,flagged_anomalous
 ID:1983,sampling_site,ID:1983,state_territory,Virginia,2022-12-31,full_participation,observed_valid,reduced_participation,observed_low_coverage,reduced_participation,observed_low_coverage,High,observed_valid,High,observed_valid,Very Low,observed_valid,8.79,observed_valid,13.1,observed_valid,1.0,observed_valid
@@ -955,6 +958,7 @@ ID:1985,sampling_site,ID:1985,state_territory,Virginia,2026-11-07,full_participa
 ID:1985,sampling_site,ID:1985,state_territory,Virginia,2026-11-14,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,6.7,observed_valid,,,,
 ID:1985,sampling_site,ID:1985,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,12.99,observed_valid,,,,
 ID:1985,sampling_site,ID:1985,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,14.59,observed_valid,,,,
+ID:1985,sampling_site,ID:1985,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
 ID:1986,sampling_site,ID:1986,state_territory,Virginia,2022-06-25,full_participation,observed_valid,,,,,Low,observed_valid,,,,,4.87,observed_valid,,,,
 ID:1986,sampling_site,ID:1986,state_territory,Virginia,2022-07-02,full_participation,observed_valid,,,,,Low,observed_valid,,,,,3.89,observed_valid,,,,
 ID:1986,sampling_site,ID:1986,state_territory,Virginia,2022-07-09,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,2.49,observed_valid,,,,
@@ -1187,6 +1191,7 @@ ID:1986,sampling_site,ID:1986,state_territory,Virginia,2026-11-14,full_participa
 ID:1986,sampling_site,ID:1986,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,,,Very Low,flagged_anomalous,Very Low,observed_valid,,,2.07,flagged_anomalous,1.0,observed_valid,,
 ID:1986,sampling_site,ID:1986,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,,,Very High,flagged_anomalous,Very Low,observed_valid,,,42.12,flagged_anomalous,1.0,observed_valid,,
 ID:1986,sampling_site,ID:1986,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,,,Very High,observed_valid,Very Low,observed_valid,,,40.28,observed_valid,1.0,observed_valid,,
+ID:1986,sampling_site,ID:1986,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,,,Very High,observed_valid,Very Low,observed_valid,,,22.46,observed_valid,1.0,observed_valid,,
 ID:1987,sampling_site,ID:1987,state_territory,Virginia,2022-06-11,full_participation,observed_valid,,,,,Low,observed_valid,,,,,4.9,observed_valid,,,,
 ID:1987,sampling_site,ID:1987,state_territory,Virginia,2022-06-18,full_participation,observed_valid,,,,,Low,observed_valid,,,,,2.96,observed_valid,,,,
 ID:1987,sampling_site,ID:1987,state_territory,Virginia,2022-06-25,full_participation,observed_valid,,,,,High,observed_valid,,,,,8.92,observed_valid,,,,
@@ -1659,6 +1664,7 @@ ID:1988,sampling_site,ID:1988,state_territory,Virginia,2026-11-14,full_participa
 ID:1988,sampling_site,ID:1988,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.97,observed_valid,,,,
 ID:1988,sampling_site,ID:1988,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,High,flagged_anomalous,,,,,10.08,flagged_anomalous,,,,
 ID:1988,sampling_site,ID:1988,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,18.39,observed_valid,,,,
+ID:1988,sampling_site,ID:1988,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,High,observed_valid,,,,,9.55,observed_valid,,,,
 ID:1990,sampling_site,ID:1990,state_territory,Virginia,2023-04-01,,,reduced_participation,observed_low_coverage,,,,,Low,observed_valid,,,,,3.59,observed_valid,,
 ID:1990,sampling_site,ID:1990,state_territory,Virginia,2023-04-08,,,reduced_participation,observed_low_coverage,,,,,Low,observed_valid,,,,,3.59,observed_valid,,
 ID:1990,sampling_site,ID:1990,state_territory,Virginia,2023-04-15,reduced_participation,observed_low_coverage,reduced_participation,observed_low_coverage,,,Very High,observed_valid,Low,observed_valid,,,16.46,observed_valid,3.59,observed_valid,,
@@ -2013,6 +2019,7 @@ ID:1992,sampling_site,ID:1992,state_territory,Virginia,2026-11-14,full_participa
 ID:1992,sampling_site,ID:1992,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,21.98,observed_valid,,,,
 ID:1992,sampling_site,ID:1992,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,27.8,observed_valid,,,,
 ID:1992,sampling_site,ID:1992,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,18.4,observed_valid,,,,
+ID:1992,sampling_site,ID:1992,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,20.67,observed_valid,,,,
 ID:1993,sampling_site,ID:1993,state_territory,Virginia,2022-07-09,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,15.29,observed_valid,,,,
 ID:1993,sampling_site,ID:1993,state_territory,Virginia,2022-07-16,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,7.52,observed_valid,,,,
 ID:1993,sampling_site,ID:1993,state_territory,Virginia,2022-07-23,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,6.95,observed_valid,,,,
@@ -2214,6 +2221,7 @@ ID:1993,sampling_site,ID:1993,state_territory,Virginia,2026-11-14,full_participa
 ID:1993,sampling_site,ID:1993,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Low,observed_valid,Very Low,observed_valid,15.15,observed_valid,3.12,observed_valid,1.0,observed_valid
 ID:1993,sampling_site,ID:1993,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Moderate,observed_valid,Low,observed_valid,19.37,observed_valid,5.95,observed_valid,2.49,observed_valid
 ID:1993,sampling_site,ID:1993,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Moderate,observed_valid,Very Low,observed_valid,19.16,observed_valid,8.94,observed_valid,1.0,observed_valid
+ID:1993,sampling_site,ID:1993,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Low,observed_valid,Low,observed_valid,22.46,observed_valid,4.2,observed_valid,2.67,observed_valid
 ID:1994,sampling_site,ID:1994,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,48.5,observed_valid,,,,
 ID:1994,sampling_site,ID:1994,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,48.5,observed_valid,,,,
 ID:1994,sampling_site,ID:1994,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,36.0,observed_valid,,,,
@@ -2462,8 +2470,9 @@ ID:1994,sampling_site,ID:1994,state_territory,Virginia,2026-10-24,full_participa
 ID:1994,sampling_site,ID:1994,state_territory,Virginia,2026-11-07,full_participation,observed_valid,,,full_participation,observed_valid,Very High,flagged_anomalous,,,Very Low,observed_valid,25.42,flagged_anomalous,,,1.0,observed_valid
 ID:1994,sampling_site,ID:1994,state_territory,Virginia,2026-11-14,full_participation,observed_valid,,,full_participation,observed_valid,Very Low,flagged_anomalous,,,Very Low,observed_valid,1.0,flagged_anomalous,,,1.0,observed_valid
 ID:1994,sampling_site,ID:1994,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,full_participation,observed_valid,Low,observed_valid,,,Very Low,observed_valid,4.09,observed_valid,,,1.0,observed_valid
-ID:1994,sampling_site,ID:1994,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,full_participation,observed_valid,Very High,flagged_anomalous,,,Very Low,observed_valid,73.87,flagged_anomalous,,,1.0,observed_valid
+ID:1994,sampling_site,ID:1994,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,full_participation,observed_valid,Very High,flagged_anomalous,,,Very Low,observed_valid,121.25,flagged_anomalous,,,1.0,observed_valid
 ID:1994,sampling_site,ID:1994,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,full_participation,observed_valid,Very High,observed_valid,,,Very Low,observed_valid,68.9,observed_valid,,,1.0,observed_valid
+ID:1994,sampling_site,ID:1994,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,full_participation,observed_valid,Very High,observed_valid,,,Very Low,observed_valid,121.25,observed_valid,,,1.0,observed_valid
 ID:1995,sampling_site,ID:1995,state_territory,Virginia,2022-10-01,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,2.32,observed_valid,,,,
 ID:1995,sampling_site,ID:1995,state_territory,Virginia,2022-10-08,full_participation,observed_valid,,,,,Low,observed_valid,,,,,3.81,observed_valid,,,,
 ID:1995,sampling_site,ID:1995,state_territory,Virginia,2022-10-22,full_participation,observed_valid,,,,,Low,observed_valid,,,,,3.61,observed_valid,,,,
@@ -2652,6 +2661,7 @@ ID:1995,sampling_site,ID:1995,state_territory,Virginia,2026-11-14,full_participa
 ID:1995,sampling_site,ID:1995,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,full_participation,observed_valid,Low,observed_valid,,,Very Low,observed_valid,3.84,observed_valid,,,1.0,observed_valid
 ID:1995,sampling_site,ID:1995,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,full_participation,observed_valid,Very High,flagged_anomalous,,,Very Low,observed_valid,12.59,flagged_anomalous,,,1.0,observed_valid
 ID:1995,sampling_site,ID:1995,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,full_participation,observed_valid,Very High,observed_valid,,,Very Low,observed_valid,17.47,observed_valid,,,1.0,observed_valid
+ID:1995,sampling_site,ID:1995,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,full_participation,observed_valid,Very High,observed_valid,,,Very High,flagged_anomalous,17.52,observed_valid,,,3813.15,flagged_anomalous
 ID:1996,sampling_site,ID:1996,state_territory,Virginia,2022-01-01,reduced_participation,observed_low_coverage,,,,,High,observed_valid,,,,,9.13,observed_valid,,,,
 ID:1996,sampling_site,ID:1996,state_territory,Virginia,2022-01-08,reduced_participation,observed_low_coverage,,,,,Very High,observed_valid,,,,,13.44,observed_valid,,,,
 ID:1996,sampling_site,ID:1996,state_territory,Virginia,2022-01-15,reduced_participation,observed_low_coverage,,,,,High,observed_valid,,,,,10.11,observed_valid,,,,
@@ -2993,6 +3003,7 @@ ID:1998,sampling_site,ID:1998,state_territory,Virginia,2026-11-14,full_participa
 ID:1998,sampling_site,ID:1998,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,observed_valid,Very Low,observed_valid,12.71,observed_valid,10574947.31,observed_valid,1.0,observed_valid
 ID:1998,sampling_site,ID:1998,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,observed_valid,Very Low,observed_valid,27.7,observed_valid,1123.64,observed_valid,1.0,observed_valid
 ID:1998,sampling_site,ID:1998,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,High,observed_valid,Very High,observed_valid,Very Low,observed_valid,11.41,observed_valid,1768.23,observed_valid,1.0,observed_valid
+ID:1998,sampling_site,ID:1998,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Moderate,observed_valid,Very Low,flagged_anomalous,Very Low,observed_valid,7.07,observed_valid,1.0,flagged_anomalous,1.0,observed_valid
 ID:1999,sampling_site,ID:1999,state_territory,Virginia,2022-01-01,reduced_participation,observed_low_coverage,,,,,High,observed_valid,,,,,8.08,observed_valid,,,,
 ID:1999,sampling_site,ID:1999,state_territory,Virginia,2022-01-08,reduced_participation,observed_low_coverage,,,,,Moderate,observed_valid,,,,,7.52,observed_valid,,,,
 ID:1999,sampling_site,ID:1999,state_territory,Virginia,2022-01-15,reduced_participation,observed_low_coverage,,,,,Very High,observed_valid,,,,,18.46,observed_valid,,,,
@@ -3179,6 +3190,7 @@ ID:2000,sampling_site,ID:2000,state_territory,Virginia,2026-11-14,full_participa
 ID:2000,sampling_site,ID:2000,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,,,Very High,observed_valid,Very High,observed_valid,,,13.28,observed_valid,1601.97,observed_valid,,
 ID:2000,sampling_site,ID:2000,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,,,Very High,observed_valid,Very High,observed_valid,,,50.53,observed_valid,4842.96,observed_valid,,
 ID:2000,sampling_site,ID:2000,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,,,High,observed_valid,Very Low,flagged_anomalous,,,10.93,observed_valid,1.0,flagged_anomalous,,
+ID:2000,sampling_site,ID:2000,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,,,Very Low,flagged_anomalous,Very Low,observed_valid,,,1.0,flagged_anomalous,1.0,observed_valid,,
 ID:2001,sampling_site,ID:2001,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,29.07,observed_valid,,,,
 ID:2001,sampling_site,ID:2001,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,29.07,observed_valid,,,,
 ID:2001,sampling_site,ID:2001,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,22.79,observed_valid,,,,
@@ -3432,6 +3444,7 @@ ID:2001,sampling_site,ID:2001,state_territory,Virginia,2026-11-14,full_participa
 ID:2001,sampling_site,ID:2001,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,15.83,flagged_anomalous,,,,
 ID:2001,sampling_site,ID:2001,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,19.48,observed_valid,,,,
 ID:2001,sampling_site,ID:2001,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,22.48,observed_valid,,,,
+ID:2001,sampling_site,ID:2001,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Low,flagged_anomalous,,,,,3.84,flagged_anomalous,,,,
 ID:2002,sampling_site,ID:2002,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.42,observed_valid,,,,
 ID:2002,sampling_site,ID:2002,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,High,flagged_anomalous,,,,,10.23,flagged_anomalous,,,,
 ID:2002,sampling_site,ID:2002,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,32.18,observed_valid,,,,
@@ -3688,6 +3701,7 @@ ID:2002,sampling_site,ID:2002,state_territory,Virginia,2026-11-14,full_participa
 ID:2002,sampling_site,ID:2002,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,52.7,observed_valid,,,,
 ID:2002,sampling_site,ID:2002,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,50.66,observed_valid,,,,
 ID:2002,sampling_site,ID:2002,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,51.89,observed_valid,,,,
+ID:2002,sampling_site,ID:2002,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,27.85,observed_valid,,,,
 ID:2003,sampling_site,ID:2003,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,13.53,observed_valid,,,,
 ID:2003,sampling_site,ID:2003,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,High,observed_valid,,,,,10.72,observed_valid,,,,
 ID:2003,sampling_site,ID:2003,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,34.53,observed_valid,,,,
@@ -3945,6 +3959,7 @@ ID:2003,sampling_site,ID:2003,state_territory,Virginia,2026-11-14,full_participa
 ID:2003,sampling_site,ID:2003,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,High,flagged_anomalous,,,,,11.57,flagged_anomalous,,,,
 ID:2003,sampling_site,ID:2003,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,5.26,observed_valid,,,,
 ID:2003,sampling_site,ID:2003,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,6.65,observed_valid,,,,
+ID:2003,sampling_site,ID:2003,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,7.53,observed_valid,,,,
 ID:2004,sampling_site,ID:2004,state_territory,Virginia,2022-06-18,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2004,sampling_site,ID:2004,state_territory,Virginia,2022-06-25,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2004,sampling_site,ID:2004,state_territory,Virginia,2022-07-02,full_participation,observed_valid,,,,,Low,observed_valid,,,,,2.89,observed_valid,,,,
@@ -4389,6 +4404,7 @@ ID:2005,sampling_site,ID:2005,state_territory,Virginia,2026-11-14,full_participa
 ID:2005,sampling_site,ID:2005,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Moderate,flagged_anomalous,Very Low,flagged_anomalous,Very Low,flagged_anomalous,7.58,flagged_anomalous,2.28,flagged_anomalous,1.0,flagged_anomalous
 ID:2005,sampling_site,ID:2005,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,High,flagged_anomalous,Very High,flagged_anomalous,Very Low,flagged_anomalous,8.97,flagged_anomalous,661.21,flagged_anomalous,1.0,flagged_anomalous
 ID:2005,sampling_site,ID:2005,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,High,flagged_anomalous,Moderate,flagged_anomalous,Very Low,flagged_anomalous,8.07,flagged_anomalous,9.23,flagged_anomalous,1.0,flagged_anomalous
+ID:2005,sampling_site,ID:2005,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Moderate,flagged_anomalous,Moderate,flagged_anomalous,Very Low,flagged_anomalous,5.16,flagged_anomalous,7.47,flagged_anomalous,1.0,flagged_anomalous
 ID:2006,sampling_site,ID:2006,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,22.62,observed_valid,,,,
 ID:2006,sampling_site,ID:2006,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,22.34,observed_valid,,,,
 ID:2006,sampling_site,ID:2006,state_territory,Virginia,2022-01-22,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,12.9,observed_valid,,,,
@@ -4643,6 +4659,7 @@ ID:2006,sampling_site,ID:2006,state_territory,Virginia,2026-11-14,full_participa
 ID:2006,sampling_site,ID:2006,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,High,flagged_anomalous,Very Low,observed_valid,Very Low,observed_valid,9.0,flagged_anomalous,2.31,observed_valid,1.0,observed_valid
 ID:2006,sampling_site,ID:2006,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,flagged_anomalous,Low,observed_valid,Very Low,observed_valid,14.7,flagged_anomalous,3.39,observed_valid,1.0,observed_valid
 ID:2006,sampling_site,ID:2006,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,flagged_anomalous,Low,observed_valid,Very Low,observed_valid,12.7,flagged_anomalous,4.57,observed_valid,1.0,observed_valid
+ID:2006,sampling_site,ID:2006,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,High,flagged_anomalous,Moderate,observed_valid,Very Low,observed_valid,8.42,flagged_anomalous,6.19,observed_valid,1.0,observed_valid
 ID:2007,sampling_site,ID:2007,state_territory,Virginia,2022-06-18,reduced_participation,observed_low_coverage,,,,,Very Low,observed_valid,,,,,1.97,observed_valid,,,,
 ID:2007,sampling_site,ID:2007,state_territory,Virginia,2022-06-25,reduced_participation,observed_low_coverage,,,,,Low,observed_valid,,,,,2.78,observed_valid,,,,
 ID:2007,sampling_site,ID:2007,state_territory,Virginia,2022-07-02,reduced_participation,observed_low_coverage,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
@@ -5080,6 +5097,7 @@ ID:2009,sampling_site,ID:2009,state_territory,Virginia,2026-11-14,full_participa
 ID:2009,sampling_site,ID:2009,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,full_participation,observed_valid,Very High,flagged_anomalous,,,Very Low,observed_valid,18.88,flagged_anomalous,,,1.0,observed_valid
 ID:2009,sampling_site,ID:2009,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,full_participation,observed_valid,Very High,observed_valid,,,Very Low,observed_valid,53.23,observed_valid,,,1.0,observed_valid
 ID:2009,sampling_site,ID:2009,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,full_participation,observed_valid,Very High,observed_valid,,,Very Low,observed_valid,66.85,observed_valid,,,1.0,observed_valid
+ID:2009,sampling_site,ID:2009,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,full_participation,observed_valid,Very High,observed_valid,,,Very Low,observed_valid,54.98,observed_valid,,,1.0,observed_valid
 ID:2011,sampling_site,ID:2011,state_territory,Virginia,2022-06-11,reduced_participation,observed_low_coverage,,,,,Low,observed_valid,,,,,4.78,observed_valid,,,,
 ID:2011,sampling_site,ID:2011,state_territory,Virginia,2022-06-18,reduced_participation,observed_low_coverage,,,,,Very High,flagged_anomalous,,,,,15.05,flagged_anomalous,,,,
 ID:2011,sampling_site,ID:2011,state_territory,Virginia,2022-06-25,reduced_participation,observed_low_coverage,,,,,High,observed_valid,,,,,8.96,observed_valid,,,,
@@ -5585,11 +5603,12 @@ ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-10-10,full_participa
 ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-10-17,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,44.51,flagged_anomalous,,,,
 ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-10-24,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
 ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-10-31,full_participation,observed_valid,,,,,High,flagged_anomalous,,,,,8.05,flagged_anomalous,,,,
-ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-11-07,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,208.19,observed_valid,,,,
+ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-11-07,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,431.17,observed_valid,,,,
 ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-11-14,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
 ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,High,flagged_anomalous,,,,,8.32,flagged_anomalous,,,,
 ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
+ID:2014,sampling_site,ID:2014,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,431.17,flagged_anomalous,,,,
 ID:2015,sampling_site,ID:2015,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,15.91,observed_valid,,,,
 ID:2015,sampling_site,ID:2015,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,14.14,observed_valid,,,,
 ID:2015,sampling_site,ID:2015,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,23.66,observed_valid,,,,
@@ -5847,6 +5866,7 @@ ID:2015,sampling_site,ID:2015,state_territory,Virginia,2026-11-14,full_participa
 ID:2015,sampling_site,ID:2015,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very Low,observed_valid,Very Low,observed_valid,11.74,observed_valid,2.33,observed_valid,1.0,observed_valid
 ID:2015,sampling_site,ID:2015,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Moderate,observed_valid,Very High,flagged_anomalous,22.0,observed_valid,9.45,observed_valid,277.32,flagged_anomalous
 ID:2015,sampling_site,ID:2015,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Moderate,observed_valid,Very High,observed_valid,20.96,observed_valid,9.01,observed_valid,101.77,observed_valid
+ID:2015,sampling_site,ID:2015,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Moderate,observed_valid,Low,observed_valid,Very High,observed_valid,7.87,observed_valid,2.48,observed_valid,70.49,observed_valid
 ID:2016,sampling_site,ID:2016,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,21.76,observed_valid,,,,
 ID:2016,sampling_site,ID:2016,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,29.11,observed_valid,,,,
 ID:2016,sampling_site,ID:2016,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,29.11,observed_valid,,,,
@@ -6100,10 +6120,11 @@ ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-10-17,full_participa
 ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-10-24,full_participation,observed_valid,,,,,High,observed_valid,,,,,7.99,observed_valid,,,,
 ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-10-31,full_participation,observed_valid,,,,,High,observed_valid,,,,,10.65,observed_valid,,,,
 ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-11-07,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,17.29,observed_valid,,,,
-ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-11-14,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,25.13,observed_valid,,,,
+ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-11-14,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,29.01,observed_valid,,,,
 ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,26.22,observed_valid,,,,
 ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,44.97,observed_valid,,,,
-ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,34.45,observed_valid,,,,
+ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,38.33,observed_valid,,,,
+ID:2016,sampling_site,ID:2016,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,26.86,observed_valid,,,,
 ID:2017,sampling_site,ID:2017,state_territory,Virginia,2022-01-01,reduced_participation,observed_low_coverage,,,,,Very High,observed_valid,,,,,26.89,observed_valid,,,,
 ID:2017,sampling_site,ID:2017,state_territory,Virginia,2022-01-08,reduced_participation,observed_low_coverage,,,,,Very High,observed_valid,,,,,22.84,observed_valid,,,,
 ID:2017,sampling_site,ID:2017,state_territory,Virginia,2022-01-15,reduced_participation,observed_low_coverage,,,,,Very High,observed_valid,,,,,50.14,observed_valid,,,,
@@ -6401,6 +6422,7 @@ ID:2019,sampling_site,ID:2019,state_territory,Virginia,2026-11-14,full_participa
 ID:2019,sampling_site,ID:2019,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,,,Very High,observed_valid,Very High,observed_valid,,,15.73,observed_valid,40141.56,observed_valid,,
 ID:2019,sampling_site,ID:2019,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,,,Very High,observed_valid,Very High,observed_valid,,,28.52,observed_valid,113224.73,observed_valid,,
 ID:2019,sampling_site,ID:2019,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,,,Very High,observed_valid,Very High,observed_valid,,,22.45,observed_valid,201925.91,observed_valid,,
+ID:2019,sampling_site,ID:2019,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,,,Very High,observed_valid,Very Low,flagged_anomalous,,,14.35,observed_valid,1.0,flagged_anomalous,,
 ID:2020,sampling_site,ID:2020,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,23.65,observed_valid,,,,
 ID:2020,sampling_site,ID:2020,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,33.77,observed_valid,,,,
 ID:2020,sampling_site,ID:2020,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,17.78,observed_valid,,,,
@@ -6651,6 +6673,7 @@ ID:2020,sampling_site,ID:2020,state_territory,Virginia,2026-11-14,full_participa
 ID:2020,sampling_site,ID:2020,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,High,flagged_anomalous,,,,,9.01,flagged_anomalous,,,,
 ID:2020,sampling_site,ID:2020,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
 ID:2020,sampling_site,ID:2020,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,252.8,flagged_anomalous,,,,
+ID:2020,sampling_site,ID:2020,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,57.62,observed_valid,,,,
 ID:2021,sampling_site,ID:2021,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,48.11,observed_valid,,,,
 ID:2021,sampling_site,ID:2021,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,48.11,observed_valid,,,,
 ID:2021,sampling_site,ID:2021,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,41.46,observed_valid,,,,
@@ -6896,6 +6919,7 @@ ID:2021,sampling_site,ID:2021,state_territory,Virginia,2026-11-14,full_participa
 ID:2021,sampling_site,ID:2021,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,18.49,observed_valid,,,,
 ID:2021,sampling_site,ID:2021,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,13.89,observed_valid,,,,
 ID:2021,sampling_site,ID:2021,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
+ID:2021,sampling_site,ID:2021,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2022,sampling_site,ID:2022,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,65.03,observed_valid,,,,
 ID:2022,sampling_site,ID:2022,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,65.03,observed_valid,,,,
 ID:2022,sampling_site,ID:2022,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,47.57,observed_valid,,,,
@@ -7146,6 +7170,7 @@ ID:2022,sampling_site,ID:2022,state_territory,Virginia,2026-11-14,full_participa
 ID:2022,sampling_site,ID:2022,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,29.97,observed_valid,,,,
 ID:2022,sampling_site,ID:2022,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,114.25,observed_valid,,,,
 ID:2022,sampling_site,ID:2022,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,55.29,observed_valid,,,,
+ID:2022,sampling_site,ID:2022,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,7.3,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,23.2,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,28.76,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,28.76,observed_valid,,,,
@@ -7306,9 +7331,9 @@ ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-02-15,full_participa
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-02-22,full_participation,observed_valid,reduced_participation,observed_low_coverage,reduced_participation,observed_low_coverage,Low,observed_valid,Very High,observed_valid,Very High,observed_valid,4.13,observed_valid,291108.65,observed_valid,43.09,observed_valid
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-03-01,full_participation,observed_valid,reduced_participation,observed_low_coverage,reduced_participation,observed_low_coverage,Very Low,observed_valid,Very High,observed_valid,Very High,observed_valid,0.21,observed_valid,6387.17,observed_valid,43.09,observed_valid
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-03-08,full_participation,observed_valid,reduced_participation,observed_low_coverage,reduced_participation,observed_low_coverage,Very Low,observed_valid,Very High,observed_valid,Very High,observed_valid,0.21,observed_valid,6387.17,observed_valid,43.09,observed_valid
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-03-15,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,15.57,flagged_anomalous,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-03-15,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,14.47,flagged_anomalous,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-03-22,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-03-29,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,7.64,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-03-29,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,7.24,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-04-05,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-04-12,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-04-19,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
@@ -7324,7 +7349,7 @@ ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-06-21,full_participa
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-06-28,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-07-05,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-07-12,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-07-19,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,24.29,flagged_anomalous,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-07-19,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,22.31,flagged_anomalous,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-07-26,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-08-02,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-08-09,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
@@ -7348,9 +7373,9 @@ ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-12-13,full_participa
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-12-20,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2025-12-27,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-01-03,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-01-10,full_participation,observed_valid,,,,,High,flagged_anomalous,,,,,10.94,flagged_anomalous,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-01-10,full_participation,observed_valid,,,,,High,flagged_anomalous,,,,,10.26,flagged_anomalous,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-01-17,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-01-24,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,57.25,flagged_anomalous,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-01-24,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,51.38,flagged_anomalous,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-01-31,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-02-07,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-02-14,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
@@ -7382,20 +7407,21 @@ ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-08-08,full_participa
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-08-15,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-08-22,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-08-29,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-09-05,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,123.4,flagged_anomalous,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-09-05,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,170.66,flagged_anomalous,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-09-12,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-09-19,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-09-26,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-03,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,29.27,flagged_anomalous,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-10,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,18.8,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-17,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,11.82,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-24,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,13.51,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-31,full_participation,observed_valid,,,,,High,observed_valid,,,,,10.42,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-11-07,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,23.31,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-03,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,26.74,flagged_anomalous,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-10,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,17.38,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-17,full_participation,observed_valid,,,,,High,observed_valid,,,,,11.06,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-24,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,12.61,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-10-31,full_participation,observed_valid,,,,,High,observed_valid,,,,,9.79,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-11-07,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,21.43,observed_valid,,,,
 ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-11-14,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,28.98,flagged_anomalous,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,40.27,observed_valid,,,,
-ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,123.4,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,26.48,flagged_anomalous,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,36.49,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,108.49,observed_valid,,,,
+ID:2023,sampling_site,ID:2023,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,170.66,observed_valid,,,,
 ID:2024,sampling_site,ID:2024,state_territory,Virginia,2022-06-04,reduced_participation,observed_low_coverage,,,,,Moderate,observed_valid,,,,,6.01,observed_valid,,,,
 ID:2024,sampling_site,ID:2024,state_territory,Virginia,2022-06-11,reduced_participation,observed_low_coverage,,,,,Low,observed_valid,,,,,4.43,observed_valid,,,,
 ID:2024,sampling_site,ID:2024,state_territory,Virginia,2022-06-18,reduced_participation,observed_low_coverage,,,,,Low,observed_valid,,,,,3.98,observed_valid,,,,
@@ -7613,6 +7639,7 @@ ID:2025,sampling_site,ID:2025,state_territory,Virginia,2026-11-14,full_participa
 ID:2025,sampling_site,ID:2025,state_territory,Virginia,2026-11-21,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,High,observed_valid,Low,observed_valid,34.96,observed_valid,10.23,observed_valid,2.3,observed_valid
 ID:2025,sampling_site,ID:2025,state_territory,Virginia,2026-11-28,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Very High,observed_valid,Low,observed_valid,27.58,observed_valid,30.57,observed_valid,3.06,observed_valid
 ID:2025,sampling_site,ID:2025,state_territory,Virginia,2026-12-05,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,High,observed_valid,High,observed_valid,29.49,observed_valid,11.64,observed_valid,6.52,observed_valid
+ID:2025,sampling_site,ID:2025,state_territory,Virginia,2026-12-12,full_participation,observed_valid,full_participation,observed_valid,full_participation,observed_valid,Very High,observed_valid,Moderate,observed_valid,Moderate,observed_valid,26.7,observed_valid,8.79,observed_valid,4.51,observed_valid
 ID:2026,sampling_site,ID:2026,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,23.59,observed_valid,,,,
 ID:2026,sampling_site,ID:2026,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,High,observed_valid,,,,,9.68,observed_valid,,,,
 ID:2026,sampling_site,ID:2026,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,23.59,observed_valid,,,,
@@ -7855,6 +7882,7 @@ ID:2026,sampling_site,ID:2026,state_territory,Virginia,2026-11-07,full_participa
 ID:2026,sampling_site,ID:2026,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,34.68,observed_valid,,,,
 ID:2026,sampling_site,ID:2026,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,47.75,observed_valid,,,,
 ID:2026,sampling_site,ID:2026,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Moderate,observed_valid,,,,,6.29,observed_valid,,,,
+ID:2026,sampling_site,ID:2026,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2027,sampling_site,ID:2027,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,51.72,observed_valid,,,,
 ID:2027,sampling_site,ID:2027,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,51.72,observed_valid,,,,
 ID:2027,sampling_site,ID:2027,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,51.2,observed_valid,,,,
@@ -8110,8 +8138,10 @@ ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-10-24,full_participa
 ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-10-31,full_participation,observed_valid,,,,,High,observed_valid,,,,,10.24,observed_valid,,,,
 ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-11-07,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,33.34,observed_valid,,,,
 ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-11-14,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,22.51,observed_valid,,,,
-ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,63.95,observed_valid,,,,
-ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,63.95,observed_valid,,,,
+ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,71.51,observed_valid,,,,
+ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,79.07,observed_valid,,,,
+ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,74.05,observed_valid,,,,
+ID:2027,sampling_site,ID:2027,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,46.98,observed_valid,,,,
 ID:2028,sampling_site,ID:2028,state_territory,Virginia,2022-01-01,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,32.6,observed_valid,,,,
 ID:2028,sampling_site,ID:2028,state_territory,Virginia,2022-01-08,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,20.94,observed_valid,,,,
 ID:2028,sampling_site,ID:2028,state_territory,Virginia,2022-01-15,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,32.6,observed_valid,,,,
@@ -8361,6 +8391,7 @@ ID:2028,sampling_site,ID:2028,state_territory,Virginia,2026-11-14,full_participa
 ID:2028,sampling_site,ID:2028,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very Low,observed_valid,,,,,1.0,observed_valid,,,,
 ID:2028,sampling_site,ID:2028,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,flagged_anomalous,,,,,85.27,flagged_anomalous,,,,
 ID:2028,sampling_site,ID:2028,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,100.8,observed_valid,,,,
+ID:2028,sampling_site,ID:2028,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,
 ID:2029,sampling_site,ID:2029,state_territory,Virginia,2022-01-08,reduced_participation,observed_low_coverage,,,,,Very High,observed_valid,,,,,34.4,observed_valid,,,,
 ID:2029,sampling_site,ID:2029,state_territory,Virginia,2022-01-15,reduced_participation,observed_low_coverage,,,,,Very High,observed_valid,,,,,38.14,observed_valid,,,,
 ID:2029,sampling_site,ID:2029,state_territory,Virginia,2022-01-22,reduced_participation,observed_low_coverage,,,,,Very High,observed_valid,,,,,38.14,observed_valid,,,,
@@ -8631,3 +8662,4 @@ ID:2030,sampling_site,ID:2030,state_territory,Virginia,2026-11-14,full_participa
 ID:2030,sampling_site,ID:2030,state_territory,Virginia,2026-11-21,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,49.67,observed_valid,,,,
 ID:2030,sampling_site,ID:2030,state_territory,Virginia,2026-11-28,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,53.82,observed_valid,,,,
 ID:2030,sampling_site,ID:2030,state_territory,Virginia,2026-12-05,full_participation,observed_valid,,,,,Very High,observed_valid,,,,,28.77,observed_valid,,,,
+ID:2030,sampling_site,ID:2030,state_territory,Virginia,2026-12-12,full_participation,observed_valid,,,,,Very Low,flagged_anomalous,,,,,1.0,flagged_anomalous,,,,

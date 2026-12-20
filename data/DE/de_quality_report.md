@@ -7,7 +7,7 @@ Generated from the published files in this folder. Overall result: **all checks 
 - State FIPS code: 10
 - Emergency-department regions (CDC health service areas): 2
 - Wastewater sampling sites: 9 (with COVID-19 data: 9; influenza A: 9; RSV: 9)
-- Source releases cited by the latest values (each row cites the release that first published its current value): hospital admissions 2025-04-04 to 2026-12-09 (96 releases); ED visits 2025-08-15 to 2026-12-09 (57 releases); wastewater 2026-08-07 to 2026-12-11 (19 releases)
+- Source releases cited by the latest values (each row cites the release that first published its current value): hospital admissions 2025-04-04 to 2026-12-18 (98 releases); ED visits 2025-08-15 to 2026-12-16 (58 releases); wastewater 2026-08-07 to 2026-12-18 (20 releases)
 
 ## Files
 
@@ -19,11 +19,11 @@ Generated from the published files in this folder. Overall result: **all checks 
 | `de_long_latest_2023.csv` | 4,772 | 15 | 1.0 |
 | `de_long_latest_2024.csv` | 6,032 | 15 | 1.3 |
 | `de_long_latest_2025.csv` | 5,441 | 15 | 1.2 |
-| `de_long_latest_2026.csv` | 5,483 | 15 | 1.2 |
-| `de_nhsn_wide.csv` | 331 | 24 | 0.1 |
-| `de_nssp_wide.csv` | 657 | 30 | 0.2 |
-| `de_nwss_wide.csv` | 1,976 | 24 | 0.5 |
-| `de_all_sources_wide.csv` | 331 | 275 | 0.7 |
+| `de_long_latest_2026.csv` | 5,608 | 15 | 1.2 |
+| `de_nhsn_wide.csv` | 332 | 24 | 0.1 |
+| `de_nssp_wide.csv` | 660 | 30 | 0.2 |
+| `de_nwss_wide.csv` | 1,985 | 24 | 0.5 |
+| `de_all_sources_wide.csv` | 332 | 275 | 0.7 |
 | `de_census_context.csv` | 24 | 6 | 0.0 |
 
 ## Coverage
@@ -32,16 +32,16 @@ A week counts as "with data" when the primary measure (weekly admissions, ED vis
 
 | Source | Pathogen | Regions or sites with data | First week with data | Last week with data |
 |---|---|---|---|---|
-| Hospital admissions (NHSN) | covid | 1 | 2020-08-08 | 2026-12-05 |
-| Hospital admissions (NHSN) | influenza | 1 | 2020-10-24 | 2026-12-05 |
-| Hospital admissions (NHSN) | rsv | 1 | 2024-08-10 | 2026-12-05 |
-| Emergency department visits (NSSP) | covid | 3 | 2022-10-01 | 2026-12-05 |
-| Emergency department visits (NSSP) | influenza | 3 | 2022-10-01 | 2026-12-05 |
-| Emergency department visits (NSSP) | rsv | 3 | 2022-10-01 | 2026-12-05 |
+| Hospital admissions (NHSN) | covid | 1 | 2020-08-08 | 2026-12-12 |
+| Hospital admissions (NHSN) | influenza | 1 | 2020-10-24 | 2026-12-12 |
+| Hospital admissions (NHSN) | rsv | 1 | 2024-08-10 | 2026-12-12 |
+| Emergency department visits (NSSP) | covid | 3 | 2022-10-01 | 2026-12-12 |
+| Emergency department visits (NSSP) | influenza | 3 | 2022-10-01 | 2026-12-12 |
+| Emergency department visits (NSSP) | rsv | 3 | 2022-10-01 | 2026-12-12 |
 | Emergency department visits (NSSP) | combined | 3 | 2022-10-01 | 2024-09-28 |
-| Wastewater (NWSS) | covid | 9 | 2022-04-09 | 2026-12-05 |
-| Wastewater (NWSS) | influenza | 9 | 2023-02-11 | 2026-12-05 |
-| Wastewater (NWSS) | rsv | 9 | 2023-02-11 | 2026-12-05 |
+| Wastewater (NWSS) | covid | 9 | 2022-04-09 | 2026-12-12 |
+| Wastewater (NWSS) | influenza | 9 | 2023-02-11 | 2026-12-12 |
+| Wastewater (NWSS) | rsv | 9 | 2023-02-11 | 2026-12-12 |
 
 ## Reliability flags
 
@@ -49,16 +49,16 @@ Number of rows in `de_long_latest_<year>.csv` (all years) by source, measure, an
 
 | Source | Measure | observed_valid | observed_zero | observed_low_coverage | flagged_anomalous | incidental_missing | structural_absent |
 |---|---|---|---|---|---|---|---|
-| NHSN | coverage_status | 714 | 0 | 70 | 0 | 0 | 209 |
-| NHSN | hospital_admission_count | 547 | 174 | 0 | 52 | 11 | 209 |
-| NHSN | hospital_reporting_count | 773 | 11 | 0 | 0 | 0 | 209 |
-| NSSP | ed_trend_category | 1,971 | 0 | 0 | 0 | 0 | 0 |
-| NSSP | ed_visit_percent | 2,184 | 102 | 0 | 0 | 342 | 0 |
-| NSSP | ed_visit_percent_smoothed | 2,025 | 7 | 0 | 254 | 342 | 0 |
-| NSSP | participation_status | 438 | 0 | 0 | 0 | 0 | 0 |
-| NWSS | participation_status | 3,262 | 0 | 1,284 | 0 | 0 | 0 |
-| NWSS | wastewater_activity_category | 3,805 | 0 | 0 | 741 | 0 | 0 |
-| NWSS | wastewater_activity_level | 3,805 | 0 | 0 | 741 | 0 | 0 |
+| NHSN | coverage_status | 717 | 0 | 70 | 0 | 0 | 209 |
+| NHSN | hospital_admission_count | 550 | 174 | 0 | 52 | 11 | 209 |
+| NHSN | hospital_reporting_count | 776 | 11 | 0 | 0 | 0 | 209 |
+| NSSP | ed_trend_category | 1,980 | 0 | 0 | 0 | 0 | 0 |
+| NSSP | ed_visit_percent | 2,193 | 102 | 0 | 0 | 345 | 0 |
+| NSSP | ed_visit_percent_smoothed | 2,042 | 7 | 0 | 246 | 345 | 0 |
+| NSSP | participation_status | 440 | 0 | 0 | 0 | 0 | 0 |
+| NWSS | participation_status | 3,279 | 0 | 1,294 | 0 | 0 | 0 |
+| NWSS | wastewater_activity_category | 3,826 | 0 | 0 | 747 | 0 | 0 |
+| NWSS | wastewater_activity_level | 3,826 | 0 | 0 | 747 | 0 | 0 |
 
 Thresholds behind `observed_low_coverage` and `flagged_anomalous` for this state (method in `METHODS.md`):
 
@@ -77,13 +77,13 @@ Census margin-of-error variables carrying the Census Bureau's negative placehold
 
 Location: GitHub Release assets, not stored in the repository. `metadata/release_assets.csv` lists this state's files in order, with download links and checksums: one `full` file, then one `increment` per later release holding only the source snapshots first published in it. Concatenating them in that order, keeping only the first header line, gives the complete table described here.
 
-Every published version of every value, one row per (source, week, region, pathogen, measure, source snapshot): 1,007,696 rows covering 24,282 distinct values. Of those, 8,495 (35.0%) took more than one distinct value across snapshots, i.e. were revised after first publication.
+Every published version of every value, one row per (source, week, region, pathogen, measure, source snapshot): 1,035,091 rows covering 24,407 distinct values. Of those, 8,520 (34.9%) took more than one distinct value across snapshots, i.e. were revised after first publication.
 
 | Source | Snapshots | Earliest snapshot | Latest snapshot | Rows |
 |---|---|---|---|---|
-| NHSN | 134 | 2025-04-04 | 2026-12-11 | 355,878 |
-| NSSP | 62 | 2025-08-15 | 2026-12-09 | 405,965 |
-| NWSS | 19 | 2026-08-07 | 2026-12-11 | 245,853 |
+| NHSN | 136 | 2025-04-04 | 2026-12-18 | 361,854 |
+| NSSP | 63 | 2025-08-15 | 2026-12-16 | 413,665 |
+| NWSS | 20 | 2026-08-07 | 2026-12-18 | 259,572 |
 
 ## Consistency checks
 
@@ -91,11 +91,11 @@ Every published version of every value, one row per (source, week, region, patho
 |---|---|---|
 | `de_long_latest_<year>.csv`: each file holds only weeks ending in its year | PASS | 7 files (2020, 2021, 2022, 2023, 2024, 2025, 2026); 0 rows in the wrong file |
 | Long table: one row per (source, week, region type, region, pathogen, measure) | PASS | 0 duplicate keys |
-| `de_nhsn_wide.csv` matches the long table | PASS | 2,979 cells; missing 0, unexpected 0, differing 0 |
-| `de_nssp_wide.csv` matches the long table | PASS | 7,665 cells; missing 0, unexpected 0, differing 0 |
-| `de_nwss_wide.csv` matches the long table | PASS | 13,638 cells; missing 0, unexpected 0, differing 0 |
-| `de_all_sources_wide.csv` matches the long table | PASS | 24,282 cells; missing 0, unexpected 0, differing 0 |
+| `de_nhsn_wide.csv` matches the long table | PASS | 2,988 cells; missing 0, unexpected 0, differing 0 |
+| `de_nssp_wide.csv` matches the long table | PASS | 7,700 cells; missing 0, unexpected 0, differing 0 |
+| `de_nwss_wide.csv` matches the long table | PASS | 13,719 cells; missing 0, unexpected 0, differing 0 |
+| `de_all_sources_wide.csv` matches the long table | PASS | 24,407 cells; missing 0, unexpected 0, differing 0 |
 | `de_all_sources_wide.csv` census columns match `de_census_context.csv` | PASS | 24 columns, constant across all weeks |
-| All-sources table has one row per week, weekly with no gaps, covering every week in the long table | PASS | 331 weeks, 2020-08-08 to 2026-12-05 |
+| All-sources table has one row per week, weekly with no gaps, covering every week in the long table | PASS | 332 weeks, 2020-08-08 to 2026-12-12 |
 | Revision history: one row per (key, source snapshot) | PASS | 0 duplicates |
 | Every latest-table row appears, with the same value, in the revision history | PASS | 0 missing, 0 differing |

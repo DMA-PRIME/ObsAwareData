@@ -16,6 +16,16 @@ Each release is tagged `v<version>+<data date>`, for example `v1.0.0+2026-10-16`
 
 Under Semantic Versioning, the part after `+` is build metadata: it does not affect version precedence. Two tags with the same version and different data dates are built with the same rules.
 
+## 2.0.0+2026-12-18 (released 2026-12-20)
+
+Data refresh with newer CDC source releases; the build rules are unchanged.
+
+<!-- auto:changelog_data -->
+- Source releases used, latest of each: NHSN 2026-12-18, NSSP 2026-12-16, NWSS 2026-12-18. Weeks covered: NHSN through 2026-12-12, NSSP through 2026-12-12, NWSS through 2026-12-12.
+- Revision history covers 136 NHSN, 64 NSSP, 20 NWSS releases. Release assets added in this release: 51 increment (see `metadata/release_assets.csv`).
+- Compared with 2.0.0+2026-12-11: 21,225 rows added and 0 removed in the latest-value tables; 219,785 values revised; 16,686 `observation_state` values changed.
+<!-- /auto:changelog_data -->
+
 ## 2.0.0+2026-12-11 (released 2026-12-14)
 
 Data refresh with newer CDC source releases; the build rules are unchanged.
