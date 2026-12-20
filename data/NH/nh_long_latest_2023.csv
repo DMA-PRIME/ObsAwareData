@@ -1032,7 +1032,7 @@ nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,New Hampshire,sta
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,New Hampshire,state,33,state_fips_placeholder,33000,combined,ed_visit_percent_smoothed,,percent_ed_visits,incidental_missing,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent,3.31,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,New Hampshire,state,33,state_fips_placeholder,33000,covid,ed_visit_percent_smoothed,3.05,percent_ed_visits,observed_valid,confirmed
-nssp,nssp_20261028_standard_837874e58705,2026-10-28,2023-12-23,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent,2.89,percent_ed_visits,observed_valid,confirmed
+nssp,nssp_20261216_standard_3fa73ebfcedd,2026-12-16,2023-12-23,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent,2.88,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261202_standard_5966b7fe7f9c,2026-12-02,2023-12-23,New Hampshire,state,33,state_fips_placeholder,33000,influenza,ed_visit_percent_smoothed,1.88,percent_ed_visits,flagged_anomalous,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent,1.05,percent_ed_visits,observed_valid,confirmed
 nssp,nssp_20261007_standard_20f6ca281b6a,2026-10-07,2023-12-23,New Hampshire,state,33,state_fips_placeholder,33000,rsv,ed_visit_percent_smoothed,1.32,percent_ed_visits,observed_valid,confirmed
@@ -6501,7 +6501,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-01-07,ID:2442,sampling_site,ID:2
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-01-07,ID:2442,sampling_site,ID:2442,state_territory,New Hampshire,rsv,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-01-07,ID:2442,sampling_site,ID:2442,state_territory,New Hampshire,covid,wastewater_activity_level,15.11,wval_index_not_cross_pathogen_comparable,flagged_anomalous,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-01-07,ID:2442,sampling_site,ID:2442,state_territory,New Hampshire,covid,wastewater_activity_category,Very High,ordinal_category,flagged_anomalous,confirmed
-nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-30,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,influenza,wastewater_activity_level,7.31,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261218_fadd322380fc,2026-12-18,2023-12-30,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,influenza,wastewater_activity_level,7.3,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-30,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,influenza,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-30,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,rsv,wastewater_activity_level,3.89,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-30,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,rsv,wastewater_activity_category,Moderate,ordinal_category,observed_valid,confirmed
@@ -6639,7 +6639,7 @@ nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-16,ID:2442,sampling_site,ID:2
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-16,ID:2442,sampling_site,ID:2442,state_territory,New Hampshire,rsv,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
 nwss,nwss_20261009_51c9cf708feb,2026-10-09,2023-12-16,ID:2442,sampling_site,ID:2442,state_territory,New Hampshire,covid,wastewater_activity_level,10.75,wval_index_not_cross_pathogen_comparable,flagged_anomalous,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-16,ID:2442,sampling_site,ID:2442,state_territory,New Hampshire,covid,wastewater_activity_category,High,ordinal_category,flagged_anomalous,confirmed
-nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-09,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,influenza,wastewater_activity_level,2.0,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
+nwss,nwss_20261218_fadd322380fc,2026-12-18,2023-12-09,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,influenza,wastewater_activity_level,1.99,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260807_a52a3730c376,2026-08-07,2023-12-09,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,influenza,wastewater_activity_category,Very Low,ordinal_category,observed_valid,confirmed
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-09,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,rsv,wastewater_activity_level,7.54,wval_index_not_cross_pathogen_comparable,observed_valid,observed_definition_uncertain
 nwss,nwss_20260814_8231892d6e9c,2026-08-14,2023-12-09,ID:1183,sampling_site,ID:1183,state_territory,New Hampshire,rsv,wastewater_activity_category,High,ordinal_category,observed_valid,confirmed
